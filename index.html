@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Build your Furniture Bank email signature for Gmail or Outlook.">
+<title>Furniture Bank Email Signature</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one column; a builder (fields left, live preview right) above the house rules. Brand: Furniture Bank Design System. */
+:root{
+  --ground:#FAF3E0; --surface:#FFFFFF; --ink:#07485B; --body:#47645C; --mint:#3DB792; --line:#E6DFCB;
+  --field:#FFFFFF; --btn:#07485B; --btn-ink:#FAF3E0; --mail:#FFFFFF; --note:#FFF7E3;
+  --font:Poppins,Calibri,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ground:#06232C; --surface:#0B3340; --ink:#E9F3EF; --body:#C2D6CF; --mint:#3DB792; --line:#1C4B58;
+  --field:#082B36; --btn:#96E2CB; --btn-ink:#06232C; --mail:#FFFFFF; --note:#123E4B; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --ground:#06232C; --surface:#0B3340; --ink:#E9F3EF; --body:#C2D6CF; --mint:#3DB792; --line:#1C4B58;
+  --field:#082B36; --btn:#96E2CB; --btn-ink:#06232C; --mail:#FFFFFF; --note:#123E4B; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--body);font-family:var(--font);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;gap:28px}
+header{display:grid;gap:6px;border-left:4px solid var(--mint);padding-left:18px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mint)}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.2;color:var(--ink);margin:0;text-wrap:balance}
+h2{font-size:22px;color:var(--ink);margin:0 0 12px;text-wrap:balance}
+p{margin:0}
+.lede{max-width:62ch}
+.panel{background:var(--surface);padding:24px;display:grid;gap:16px}
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:start}
+@media (max-width:760px){.builder{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--ink)}
+label small{font-weight:400;color:var(--body)}
+[hidden]{display:none!important}
+input[type=text],input[type=url],input[type=tel]{font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);background:var(--field);color:var(--ink);border-radius:6px;width:100%}
+input:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.check{display:flex;gap:10px;align-items:center;font-weight:600}
+.check input{width:18px;height:18px;accent-color:var(--mint)}
+.mail{background:var(--mail);padding:24px;border:1px solid var(--line);overflow-x:auto;color:#47645C}
+.mail .reply{font-size:15px;margin-bottom:18px;font-family:var(--font)}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+button{font:inherit;font-size:15px;font-weight:600;padding:10px 18px;border-radius:999px;border:2px solid var(--btn);background:var(--btn);color:var(--btn-ink);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.photo-tools{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:8px}
+.photo-tools input[type=file]{font:inherit;font-size:14px;color:var(--body)}
+.crop{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.crop canvas{width:120px;height:120px;border-radius:50%;background:var(--ground);flex:none}
+.sliders{display:grid;gap:8px;flex:1;min-width:160px}
+.sliders input{width:100%;accent-color:var(--mint)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{display:flex;align-items:center;gap:8px;font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;background:var(--field)}
+.seg label:has(input:checked){border-color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint)}
+.seg input{accent-color:var(--mint);margin:0}
+.toast{font-size:14px;color:var(--ink);min-height:1.4em}
+.note{background:var(--note);padding:14px 16px;font-size:14px;border-left:3px solid var(--mint)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media (max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+ul{margin:0;padding-left:20px;display:grid;gap:6px}
+ol{margin:0;padding-left:20px;display:grid;gap:6px}
+h3{font-size:16px;color:var(--ink);margin:0 0 8px}
+.spec{width:100%;border-collapse:collapse;font-size:14px}
+.spec td{padding:8px 0;border-top:1px solid var(--line);vertical-align:top}
+.spec td:first-child{font-weight:600;color:var(--ink);width:38%;padding-right:12px}
+.swatch{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px;border:1px solid var(--line)}
+code{font-size:13px}
+footer{font-size:13px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Furniture Bank brand</span>
+    <h1>Email signature</h1>
+    <p class="lede">One signature for everyone at Furniture Bank. Fill in your details, check the preview, then copy it into Gmail or Outlook. The photo is optional.</p>
+  </header>
+
+  <section class="panel builder" aria-label="Build your signature">
+    <form id="sig-form" autocomplete="off">
+      <h2>Your details</h2>
+      <div class="seg" role="radiogroup" aria-label="Your email app">
+        <label for="app-gmail"><input id="app-gmail" type="radio" name="app" checked> I use Gmail</label>
+        <label for="app-outlook"><input id="app-outlook" type="radio" name="app"> I use Outlook</label>
+      </div>
+      <label for="f-name">Name <input id="f-name" type="text" value="Jordan Lee"></label>
+      <label for="f-title">Job title <input id="f-title" type="text" value="Donor Relations Coordinator"></label>
+      <label for="f-pron">Pronouns <small>Optional</small><input id="f-pron" type="text" value="they/them"></label>
+      <label for="f-email">Email <input id="f-email" type="text" value="jordan.lee@furniturebank.org" inputmode="email"></label>
+      <label class="check" for="f-phone"><input id="f-phone" type="checkbox" checked> Show the main line</label>
+      <div id="ext-row">
+        <label for="f-ext">Your extension <small>Optional</small><input id="f-ext" type="text" value="123" inputmode="numeric"></label>
+      </div>
+      <label class="check" for="f-direct"><input id="f-direct" type="checkbox"> Show a direct line</label>
+      <div id="direct-row" hidden>
+        <label for="f-num">Direct line <small>A number that reaches you without going through the main line</small><input id="f-num" type="tel" value="" placeholder="647-555-0182" inputmode="tel"></label>
+      </div>
+      <label class="check" for="f-review"><input id="f-review" type="checkbox"> I work with donors <small style="font-weight:400">(adds the Google review line)</small></label>
+      <label class="check" for="f-photo"><input id="f-photo" type="checkbox"> Include a photo</label>
+      <div id="photo-tools" class="photo-tools" hidden>
+        <label for="f-photo-file">Your photo <small>A clear, recent photo of your face. It stays on your computer.</small>
+          <input id="f-photo-file" type="file" accept="image/*"></label>
+        <div class="crop" id="crop-row" hidden>
+          <canvas id="crop" width="176" height="176" aria-label="Your cropped photo"></canvas>
+          <div class="sliders">
+            <label for="f-zoom">Zoom <input id="f-zoom" type="range" min="1" max="3" step="0.01" value="1.2"></label>
+            <label for="f-x">Left and right <input id="f-x" type="range" min="-1" max="1" step="0.01" value="0"></label>
+            <label for="f-y">Up and down <input id="f-y" type="range" min="-1" max="1" step="0.01" value="0"></label>
+          </div>
+        </div>
+        <button type="button" class="ghost" id="copy-photo" hidden>Copy photo</button>
+        <label for="f-photo-url">Photo link <small>Optional. Only if marketing has given you a web link for your photo</small><input id="f-photo-url" type="url" placeholder="https://"></label>
+      </div>
+    </form>
+
+    <div style="display:grid;gap:14px;min-width:0">
+      <h2>Preview</h2>
+      <div class="seg" role="radiogroup" aria-label="Which signature">
+        <label for="v-full"><input id="v-full" type="radio" name="ver" checked> New emails</label>
+        <label for="v-short"><input id="v-short" type="radio" name="ver"> Replies and forwards</label>
+      </div>
+      <div class="mail">
+        <p class="reply">Hi Sam,<br><br>Thanks for the update. Tuesday works for the pickup.<br><br>Best,</p>
+        <div id="sig-preview"></div>
+      </div>
+      <div class="actions">
+        <button type="button" id="copy-rich">Copy signature</button>
+        <button type="button" class="ghost" id="copy-html">Copy HTML</button>
+        <button type="button" class="ghost" id="copy-text">Copy plain text</button>
+      </div>
+      <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      <p class="note" id="logo-note">The Furniture Bank logo is waiting on a hosted link. Until then, copied signatures leave the logo out; everything else is final.</p>
+    </div>
+  </section>
+
+  <section class="panel cols">
+    <div>
+      <h3>Put it in Gmail</h3>
+      <ol>
+        <li>With <b>New emails</b> selected, click <b>Copy signature</b>.</li>
+        <li>In Gmail, open Settings, then See all settings, then General.</li>
+        <li>Under Signature, create one called "Full" and paste.</li>
+        <li>Switch the preview to <b>Replies and forwards</b>, copy again, and paste it into a second signature called "Short".</li>
+        <li>Under Signature defaults, pick Full for new emails and Short for replies and forwards, then Save Changes at the bottom.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Put it in Outlook</h3>
+      <ol>
+        <li>With <b>New emails</b> selected, click <b>Copy signature</b>.</li>
+        <li>In Outlook, open Settings, then Mail (or Accounts), then Signatures.</li>
+        <li>Make a signature called "Full" and paste.</li>
+        <li>Switch the preview to <b>Replies and forwards</b>, copy again, and paste it into a second signature called "Short".</li>
+        <li>Set Full as the default for new messages and Short for replies and forwards, then Save.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>Check it once you've saved it</h3>
+    <ul>
+      <li>Send yourself a new email and a reply. The new email should show the full signature and the reply the short one.</li>
+      <li>Open both on your phone and on a computer, with dark mode on and off. Your name and links should stay easy to read.</li>
+      <li>If you show a phone number, tap it on your phone. It should offer to call your number (and dial your extension, if you have one).</li>
+      <li>If anything looks off, tell the marketing team which app it was in (Gmail, Outlook or Apple Mail) and send a screenshot.</li>
+    </ul>
+  </section>
+
+  <section class="panel cols">
+    <div>
+      <h3>Do</h3>
+      <ul>
+        <li>Use this signature exactly, with only your own details changed.</li>
+        <li>Write your job title the same way everywhere.</li>
+        <li>Use a real, recent photo of you, if you add one: friendly, face centred, plain background.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Don't</h3>
+      <ul>
+        <li>Add quotes, taglines, banners, social icons or a second logo.</li>
+        <li>Change the colours or fonts, or make the name or links Mint.</li>
+        <li>Put the signature in as a picture. It has to stay as text so it works with images off.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel cols">
+    <div>
+      <h3>Photo notes</h3>
+      <ul>
+        <li>Tick Include a photo, choose a photo from your computer and use the sliders to centre your face. The page crops it to a circle for you, and nothing is uploaded anywhere.</li>
+        <li><b>Outlook:</b> the photo comes along when you click Copy signature and paste.</li>
+        <li><b>Gmail:</b> Gmail drops pasted photos. Right-click the round photo and choose Save image. After pasting your signature, click just before your name, use the image button in Gmail's signature box, choose Upload, pick the saved photo and set its size to Small.</li>
+        <li>No photo is the default. The photo suits people who meet donors, partners or volunteers.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The spec</h3>
+      <table class="spec">
+        <tr><td>Font</td><td>Poppins, then Calibri, then Arial. Gmail on the web and Outlook for Windows show Arial.</td></tr>
+        <tr><td>Name</td><td><span class="swatch" style="background:#07485B"></span>Deep Teal #07485B, bold, 16 px</td></tr>
+        <tr><td>Details</td><td><span class="swatch" style="background:#47645C"></span>Dark 100 #47645C, 14 px</td></tr>
+        <tr><td>Side bar</td><td><span class="swatch" style="background:#3DB792"></span>Mint #3DB792, 3 px</td></tr>
+        <tr><td>Link</td><td>furniturebank.org, Deep Teal, underlined</td></tr>
+        <tr><td>Logo</td><td>Primary lockup, Mint colourway, 160 px wide, once</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>Final, 30 November 2026. Built from the Furniture Bank Design System email chapter. Questions go to the marketing team.</footer>
+</div>
+
+<script>
+const LOGO_PREVIEW = "data:image/png;base64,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";
+const PHOTO_PLACEHOLDER = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAAFlUlEQVR42u3dS2hcVRzH8f/cvNrEaaQJxUptY419aEuhllqL9UEXrYJP0IUoLnxVKaIbUVyoi3ZTXSniQhddSEXBhYKCUlFpKVTBjVZF0GBREbVKUlMT+3DlSjpT08nMPfd8vsvcyZ3JOd/88jtnbubWAjNmemLsVCvO01sfqRnNmWHg2iQpuQlceVlJTeDKSktmAldCWEJnKHDVpc1Z5hpxiUxg4hKZwKQlc4YCEzdvkWvERcoiF+RFymNaM8hIOY1rxEXKIhfkRcpjXzN4SDmNC/Ii5TkpDBRSnpuawUHKlaIgL1Kes8JAIOW5K8iLlOewRlyk3IsL8iLluS3Ii5TnuCAvUp7rgrxIec4L8iLluS/Ii5QdKMiLlCUuDC9SppC+SDmFC/IiZYkL8iJliQvyImWJLeJgESd90SlnCvIiZYkL8iJliXVg5NmBpS/KkMIFeZGyxCoE8qoQ0hdlSmEJjHwSWPqibClckBcpS6xCoPoVQvqirCksgVHtBJa+KHMKS2C4HhgopcDqA8peIyQwqpnA0hcppLAERvUSWPoilRSWwLCNBpRGYPUBKdUICQwVAiAwcLYC679IrQdLYKgQQHT6Zt/qw5lTv+3Jhsfv37ohnrvnhradJzK+sbgEhgoBEBggMLIU2AIOkeh+sASGCgEQGCAwCAwQGGiTwLbQEAlvpUlgqBAAgQECg8AAgQECAwQGgQECAwQGCAwCAwQGCIzM6c7ph/3zr+mGx3u6u6K3u4sVBC4nS+/dGZNTf5/2+N2b18UL225peI7jJ042fZ4+vwTtqxD/fspfDgzVBxoe/+nIeNNz/DJ+tPnzzBtgVrTnEyqz6sDDTcT65JvDMX38RMPHHPz6cNPnmV/vZ5dFXOtZs/T8hsd/P3os9nz0WcPHvPTugabPs2LRAmYRuPVsXjPa9DFP7H4n9h8a+8/XT546FU+9+l7sO/Rdw+8fmNMb6y5exCyLuNZz7erR6O/rjcmp0+9GTBybiuuefjm2XrY8rrzkwpg3ty9++G083jr4RRz6/uemz3HN6ouip8siLtp5i4Gc/rX+mT3vx7Nvfjhr59+744FYv2xxtOJWBTNl4o0dFnFV5ZEbN8XQLC2ytqxdfsbyooUdOKettMGBOfHaY3dGX09r29MFw+fGiw/dyig3eZl9NqxYEq88fHvMaZHEQ/X+eP3xu2LB4DnMsgvRHm7acGl8sHNbjC4cPqvzrF+2OPbt2h6rlpzHJrsQ7WX1yMLYv2t77N77aTz/9r44/OsfZ/y9owuH49GbN8UdV6+N7i7XRBG4Q/T39cSD118R9225PPZ/ORYff/5tHPhqLH48Mh5HJiZj4thU1Of2xfx6fywaGoyNK0fiqlVLY+PKkShqNQZFSe7UGeFmL0hrAed6YFjEAaUROKf9YKRfHyQwVAiAwECrBNaDkUr/lcBQIYDSCaxGIIX6IIFR3QohhVH29JXAqPYiTgqjzOkrgWEbDSi1wGoEylofJDDyqBBSGGVMXwmMfBZxUhhlS9//ncAkRpnkVSGQ3z6wFEZZ0lcCI8934qQwypC+Z5XAJEan5VUhkPfFPFIYnUzfliQwidFJd4qyvBCQVweGDiyFkUr6tjyBSYx2O1KU/QWCvG3vwCRGu5ywiINFnBRGp1woUn3hIG9bKgSJyZv8B5uQmLzJfzIPicmb/C4Eicmb/DYaickbs3Wz73bj5uLETfqNDGlM3uTfiSMxeZN/K5nE5E2yA+vFxK3cxTzSmLzJX41GYnOSbIVQKYhbqeuBpbGxTzqBpTFxKyMwkYlbiX8pUiuMadIJLI2JWxmBiZz3X7FK/ikmcz7Vq9JdksjVXzNksRjKVeQcFrvZrearLnNuOzTZb0elLnTuW4r2UxOU2T44gZORmqwELr3cJJ05/wDNxR6iXVPNYwAAAABJRU5ErkJggg==";
+const LOGO_URL = "https://www.furniturebank.org/wp-content/uploads/furniture-bank-email-signature-logo.jpg"; // hosted in the WordPress media library (id 49005); empty leaves the logo out of copies
+const REVIEW_URL = ""; // Google Business Profile review link ("Ask for reviews"); empty leaves the line out of copies
+let photoData = ""; // cropped photo from an upload, as a PNG data URL
+let photoImg = null;
+const FONT = "Poppins,Calibri,Arial,sans-serif";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function values(){
+  return {
+    name: $("f-name").value.trim() || "Your Name",
+    title: $("f-title").value.trim() || "Job title",
+    pron: $("f-pron").value.trim(),
+    phone: $("f-phone").checked,
+    ext: $("f-ext").value.trim(),
+    direct: $("f-direct").checked ? $("f-num").value.trim() : "",
+    email: $("f-email").value.trim(),
+    photo: $("f-photo").checked,
+    review: $("f-review").checked,
+    app: $("app-outlook").checked ? "outlook" : "gmail",
+    short: $("v-short").checked,
+    photoUrl: $("f-photo-url").value.trim()
+  };
+}
+
+function telHref(num, ext){
+  let d = num.replace(/\D/g, "");
+  if (d.length === 10) d = "1" + d;
+  const x = (ext || "").replace(/\D/g, "");
+  return "tel:+" + d + (x ? "," + x : "");
+}
+
+// The phone lines, in order: [label, shown text, tel link]. Each is optional.
+function phoneLines(v, shortOnly){
+  const lines = [];
+  if (v.direct) lines.push(["Direct", v.direct, telHref(v.direct)]);
+  if (v.phone) lines.push(["Main", "416-934-1229" + (v.ext ? ", ext. " + v.ext : ""), telHref("416-934-1229", v.ext)]);
+  return shortOnly ? lines.slice(0, 1) : lines;
+}
+
+function phoneHtml(v, p, shortOnly){
+  return phoneLines(v, shortOnly).map(([label, text, href]) =>
+    '<p style="' + p + '"><span style="font-weight:600;">' + label + '</span>&nbsp;&nbsp;<a href="' + esc(href) + '" style="color:#47645C;text-decoration:none;">' + esc(text) + '</a></p>').join("");
+}
+
+function build(v, forCopy){
+  const p = "margin:0;font-size:14px;line-height:20px;color:#47645C;";
+  const logo = forCopy ? LOGO_URL : LOGO_PREVIEW;
+  const titleLine = esc(v.title) + (v.pron ? " (" + esc(v.pron) + ")" : "");
+  const logoHtml = logo ? '<a href="https://www.furniturebank.org" style="text-decoration:none;"><img src="' + logo + '" width="160" height="30" alt="Furniture Bank" style="display:block;border:0;width:160px;height:30px;"></a>' : "";
+  const bar = 'border-left:3px solid #3DB792;padding:2px 0 2px 14px;font-family:' + FONT + ';vertical-align:top;';
+  if (v.short) {
+    return '<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr><td style="' + bar + '">' +
+      '<p style="margin:0;font-size:16px;line-height:22px;font-weight:700;color:#07485B;">' + esc(v.name) + '</p>' +
+      '<p style="' + p + '">' + titleLine + ', Furniture Bank</p>' +
+      phoneHtml(v, p, true) +
+      '</td></tr></table>';
+  }
+  let photoTd = "";
+  if (v.photo) {
+    const src = v.photoUrl || (forCopy ? (v.app === "outlook" ? photoData : "") : (photoData || PHOTO_PLACEHOLDER));
+    if (src) photoTd = '<td style="padding:2px 16px 0 0;vertical-align:top;"><img src="' + esc(src) + '" width="88" height="88" alt="' + esc(v.name) + '" style="display:block;border:0;width:88px;height:88px;border-radius:44px;"></td>';
+  }
+  return '<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr>' + photoTd +
+    '<td style="border-left:3px solid #3DB792;padding:2px 0 2px 14px;font-family:' + FONT + ';vertical-align:top;">' +
+    '<p style="margin:0;font-size:16px;line-height:22px;font-weight:700;color:#07485B;">' + esc(v.name) + '</p>' +
+    '<p style="' + p + 'margin-bottom:10px;">' + titleLine + '</p>' +
+    phoneHtml(v, p, false) +
+    (v.email ? '<p style="' + p + '"><a href="mailto:' + esc(v.email) + '" style="color:#07485B;text-decoration:underline;">' + esc(v.email) + '</a></p>' : '') +
+    '<p style="' + p + '">25 Connell Court, Unit 1, Etobicoke, ON M8Z 1E8</p>' +
+    '<p style="' + p + 'margin-bottom:12px;"><a href="https://www.furniturebank.org" style="color:#07485B;text-decoration:underline;">furniturebank.org</a></p>' +
+    logoHtml +
+    (v.review && (REVIEW_URL || !forCopy) ? '<p style="' + p + 'margin-top:10px;">Had a pickup with us? <a href="' + (REVIEW_URL || "#") + '" style="color:#07485B;text-decoration:underline;">Leave us a Google review</a></p>' : '') +
+    '</td></tr></table>';
+}
+
+function plain(v){
+  const ph = phoneLines(v, v.short).map(([label, text]) => label + "  " + text);
+  if (v.short) return [v.name, v.title + (v.pron ? " (" + v.pron + ")" : "") + ", Furniture Bank", ...ph].join("\n");
+  return [v.name, v.title + (v.pron ? " (" + v.pron + ")" : ""),
+    ...ph,
+    ...(v.email ? [v.email] : []),
+    "25 Connell Court, Unit 1, Etobicoke, ON M8Z 1E8", "furniturebank.org",
+    ...(v.review && REVIEW_URL ? ["", "Had a pickup with us? Leave us a Google review: " + REVIEW_URL] : [])].join("\n");
+}
+
+function render(){
+  const v = values();
+  $("photo-tools").hidden = !v.photo;
+  $("ext-row").hidden = !v.phone;
+  $("direct-row").hidden = !$("f-direct").checked;
+  $("sig-preview").innerHTML = build(v, false);
+  const waiting = [];
+  if (!LOGO_URL) waiting.push("the Furniture Bank logo");
+  if (v.review && !REVIEW_URL) waiting.push("the Google review link");
+  const notes = [];
+  if (waiting.length) notes.push("Still waiting on " + waiting.join(" and ") + ". Until then, copied signatures leave " + (waiting.length > 1 ? "them" : "it") + " out.");
+  if (v.photo && !v.short && !v.photoUrl && v.app === "gmail") notes.push("Gmail: your photo is left out of the copy. After pasting, add it with Gmail's image button (see Photo notes).");
+  $("logo-note").hidden = !notes.length;
+  $("logo-note").textContent = notes.join(" ");
+}
+
+function drawCrop(){
+  if (!photoImg) return;
+  const c = $("crop"), ctx = c.getContext("2d"), S = c.width;
+  const z = +$("f-zoom").value, ox = +$("f-x").value, oy = +$("f-y").value;
+  const scale = Math.max(S / photoImg.width, S / photoImg.height) * z;
+  const w = photoImg.width * scale, h = photoImg.height * scale;
+  const x = (S - w) / 2 - ox * (w - S) / 2, y = (S - h) / 2 - oy * (h - S) / 2;
+  ctx.clearRect(0, 0, S, S); ctx.save();
+  ctx.beginPath(); ctx.arc(S / 2, S / 2, S / 2, 0, Math.PI * 2); ctx.clip();
+  ctx.imageSmoothingQuality = "high"; ctx.drawImage(photoImg, x, y, w, h); ctx.restore();
+  photoData = c.toDataURL("image/png");
+  render();
+}
+
+$("f-photo-file").addEventListener("change", e => {
+  const f = e.target.files && e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => { const img = new Image(); img.onload = () => { photoImg = img; $("crop-row").hidden = false; $("copy-photo").hidden = false; drawCrop(); }; img.src = r.result; };
+  r.readAsDataURL(f);
+});
+["f-zoom", "f-x", "f-y"].forEach(id => $(id).addEventListener("input", drawCrop));
+$("copy-photo").addEventListener("click", () => {
+  $("crop").toBlob(async b => {
+    try { await navigator.clipboard.write([new ClipboardItem({"image/png": b})]); toast("Photo copied."); }
+    catch (e) { toast("Your browser blocked the copy. Right-click the round photo and choose Save image."); }
+  }, "image/png");
+});
+
+function toast(msg){ $("toast").textContent = msg; }
+
+async function copyRich(){
+  const html = build(values(), true);
+  try {
+    if (window.ClipboardItem) {
+      await navigator.clipboard.write([new ClipboardItem({
+        "text/html": new Blob([html], {type:"text/html"}),
+        "text/plain": new Blob([plain(values())], {type:"text/plain"})})]);
+      toast("Copied. Paste it into your email signature settings.");
+      return;
+    }
+    throw new Error("no rich clipboard");
+  } catch (e) {
+    selectPreview();
+    toast("Your browser blocked the copy. The preview is selected: press Ctrl+C (Cmd+C on a Mac).");
+  }
+}
+
+function selectPreview(){
+  const r = document.createRange(); r.selectNodeContents($("sig-preview"));
+  const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+}
+
+async function copyText(text, label){
+  try { await navigator.clipboard.writeText(text); toast(label + " copied."); }
+  catch (e) { toast("Your browser blocked the copy. Select the preview and press Ctrl+C."); }
+}
+
+document.querySelectorAll("#sig-form input:not([type=file]):not([type=range]), .seg input").forEach(el => el.addEventListener("input", render));
+$("copy-rich").addEventListener("click", copyRich);
+$("copy-html").addEventListener("click", () => copyText(build(values(), true), "HTML"));
+$("copy-text").addEventListener("click", () => copyText(plain(values()), "Plain text"));
+render();
+</script>
+
+</body>
+</html>
