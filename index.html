@@ -90,7 +90,7 @@ footer{font-size:13px}
       </div>
       <label for="f-name">Name <input id="f-name" type="text" value="Jordan Lee"></label>
       <label for="f-title">Job title <input id="f-title" type="text" value="Donor Relations Coordinator"></label>
-      <label for="f-pron">Pronouns <small>Optional</small><input id="f-pron" type="text" value="they/them"></label>
+      <label for="f-pron">Pronouns <small>Required, for example she/her, he/him or they/them</small><input id="f-pron" type="text" value="they/them" required aria-required="true"></label>
       <label for="f-email">Email <input id="f-email" type="text" value="jordan.lee@furniturebank.org" inputmode="email"></label>
       <label class="check" for="f-phone"><input id="f-phone" type="checkbox" checked> Show the main line</label>
       <div id="ext-row">
@@ -316,6 +316,7 @@ function render(){
   if (v.review && !REVIEW_URL) waiting.push("the Google review link");
   const notes = [];
   if (waiting.length) notes.push("Still waiting on " + waiting.join(" and ") + ". Until then, copied signatures leave " + (waiting.length > 1 ? "them" : "it") + " out.");
+  if (!v.pron) notes.push("Add your pronouns. They are required, and the copy buttons wait until you do.");
   if (v.photo && !v.short && !v.photoUrl && v.app === "gmail") notes.push("Gmail: your photo is left out of the copy. After pasting, add it with Gmail's image button (see Photo notes).");
   $("logo-note").hidden = !notes.length;
   $("logo-note").textContent = notes.join(" ");
@@ -351,7 +352,15 @@ $("copy-photo").addEventListener("click", () => {
 
 function toast(msg){ $("toast").textContent = msg; }
 
+function needPronouns(){
+  if ($("f-pron").value.trim()) return false;
+  toast("Add your pronouns before copying. They are required.");
+  $("f-pron").focus();
+  return true;
+}
+
 async function copyRich(){
+  if (needPronouns()) return;
   const html = build(values(), true);
   try {
     if (window.ClipboardItem) {
@@ -380,8 +389,8 @@ async function copyText(text, label){
 
 document.querySelectorAll("#sig-form input:not([type=file]):not([type=range]), .seg input").forEach(el => el.addEventListener("input", render));
 $("copy-rich").addEventListener("click", copyRich);
-$("copy-html").addEventListener("click", () => copyText(build(values(), true), "HTML"));
-$("copy-text").addEventListener("click", () => copyText(plain(values()), "Plain text"));
+$("copy-html").addEventListener("click", () => needPronouns() || copyText(build(values(), true), "HTML"));
+$("copy-text").addEventListener("click", () => needPronouns() || copyText(plain(values()), "Plain text"));
 render();
 </script>
 
