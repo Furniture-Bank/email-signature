@@ -267,12 +267,13 @@ function phoneHtml(v, p, shortOnly){
 function build(v, forCopy){
   const p = "margin:0;font-size:14px;line-height:20px;color:#47645C;";
   const logo = forCopy ? LOGO_URL : LOGO_PREVIEW;
-  const titleLine = esc(v.title) + (v.pron ? " (" + esc(v.pron) + ")" : "");
+  const titleLine = esc(v.title);
+  const nameLine = esc(v.name) + (v.pron ? ' <span style="font-size:14px;font-weight:400;color:#47645C;">(' + esc(v.pron) + ')</span>' : "");
   const logoHtml = logo ? '<a href="https://www.furniturebank.org" style="text-decoration:none;"><img src="' + logo + '" width="160" height="30" alt="Furniture Bank" style="display:block;border:0;width:160px;height:30px;"></a>' : "";
   const bar = 'border-left:3px solid #3DB792;padding:2px 0 2px 14px;font-family:' + FONT + ';vertical-align:top;';
   if (v.short) {
     return '<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr><td style="' + bar + '">' +
-      '<p style="margin:0;font-size:16px;line-height:22px;font-weight:700;color:#07485B;">' + esc(v.name) + '</p>' +
+      '<p style="margin:0;font-size:16px;line-height:22px;font-weight:700;color:#07485B;">' + nameLine + '</p>' +
       '<p style="' + p + '">' + titleLine + ', Furniture Bank</p>' +
       phoneHtml(v, p, true) +
       '</td></tr></table>';
@@ -284,7 +285,7 @@ function build(v, forCopy){
   }
   return '<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr>' + photoTd +
     '<td style="border-left:3px solid #3DB792;padding:2px 0 2px 14px;font-family:' + FONT + ';vertical-align:top;">' +
-    '<p style="margin:0;font-size:16px;line-height:22px;font-weight:700;color:#07485B;">' + esc(v.name) + '</p>' +
+    '<p style="margin:0;font-size:16px;line-height:22px;font-weight:700;color:#07485B;">' + nameLine + '</p>' +
     '<p style="' + p + 'margin-bottom:10px;">' + titleLine + '</p>' +
     phoneHtml(v, p, false) +
     (v.email ? '<p style="' + p + '"><a href="mailto:' + esc(v.email) + '" style="color:#07485B;text-decoration:underline;">' + esc(v.email) + '</a></p>' : '') +
@@ -297,8 +298,9 @@ function build(v, forCopy){
 
 function plain(v){
   const ph = phoneLines(v, v.short).map(([label, text]) => label + "  " + text);
-  if (v.short) return [v.name, v.title + (v.pron ? " (" + v.pron + ")" : "") + ", Furniture Bank", ...ph].join("\n");
-  return [v.name, v.title + (v.pron ? " (" + v.pron + ")" : ""),
+  const nm = v.name + (v.pron ? " (" + v.pron + ")" : "");
+  if (v.short) return [nm, v.title + ", Furniture Bank", ...ph].join("\n");
+  return [nm, v.title,
     ...ph,
     ...(v.email ? [v.email] : []),
     "25 Connell Court, Unit 1, Etobicoke, ON M8Z 1E8", "furniturebank.org",
