@@ -9,6 +9,6 @@ One email signature for everyone at Furniture Bank. Open the page, fill in your 
 ## Changing it
 Edit `index.html`. Two settings sit at the top of the script:
 - `LOGO_URL`: the hosted logo (WordPress media library).
-- `REVIEW_URL`: the Google review link; while empty, the "Leave us a Google review" line stays out of copied signatures.
+- `REVIEW_URL`: the Google review link (https://g.page/r/CTCgj36Lo4djEBE/review, set 12-01); while empty, the "Leave us a Google review" line stays out of copied signatures.
 
 Questions: the marketing team.
